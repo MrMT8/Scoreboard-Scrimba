@@ -1,0 +1,92 @@
+:root {
+    --bg: #0a0a4a;
+    --panel: #121212;
+    --text: #ffffff;
+    --accent: #ff2d55;
+    --btn: #f2f2f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #0b0b63 0%, #09124d 100%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.scoreboard-wrapper {
+    display: flex;
+    gap: 60px;
+    padding: 24px;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel {
+    text-align: center;
+    color: var(--text);
+}
+
+.panel h2 {
+    margin: 0 0 14px;
+    font-size: 3.1rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.display {
+    width: 260px;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f0f11;
+    border-radius: 10px;
+    color: var(--accent);
+    font-size: 6.5rem;
+    font-weight: 700;
+    font-family: "Courier New", monospace;
+    text-shadow: 0 0 8px rgba(255, 45, 85, 0.4);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.controls {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.score-btn {
+    width: 62px;
+    height: 56px;
+    border: 2px solid #d7d7d7;
+    background: #f3f3f3;
+    color: #111;
+    font-size: 1.8rem;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.08s ease, background 0.15s ease;
+}
+
+.score-btn:hover {
+    background: #ffffff;
+}
+
+.score-btn:active {
+    transform: scale(0.96);
+}
+
+@media (max-width: 700px) {
+    .scoreboard-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
