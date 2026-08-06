@@ -1,0 +1,14 @@
+.card{
+    background: lightgray;
+    color: #222222;
+    display: block;
+    width: 300px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+
+    padding: 20px;
+    border: 5px solid #222222;
+    border-radius: 20px;
+}
