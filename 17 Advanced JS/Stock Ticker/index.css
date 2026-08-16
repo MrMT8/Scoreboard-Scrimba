@@ -1,0 +1,48 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.ticker-container {
+  background-color: #242424;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-width: 320px;
+}
+
+.stock-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.stock-sym {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.stock-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stock-time {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
